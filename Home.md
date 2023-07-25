@@ -3,7 +3,7 @@
 1. Install the source files as a .zip file.
 2. Extract, and locate the "Blaya" folder in the un-zipped file.
 
-Steps 3-8 explains how to manually install an add-on in Blender. Feel free to skip to step 10 if you are already familiar.\
+Steps 3-8 explains how to manually install an add-on in Blender. If you are already familiar, read step 5 and then skip to step 9.
 
 3. Open Blender -> Edit -> Preferences -> Add-ons.
 4. At the top-right corner of the window, click the `Install...` button.
