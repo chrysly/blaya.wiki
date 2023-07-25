@@ -21,7 +21,7 @@ Steps 3-8 explains how to manually install an add-on in Blender. Feel free to sk
 ### Using Blaya
 1. Open a scene in Blender.
 2. Once you have made all of your changes, open the 3D-viewport's sidebar. A tab named `Maya` should appear at the bottom.
-![image](https://github.com/chrysly/blaya/assets/113642910/56792a3b-4a68-4184-9afc-d2c861b75fef)
+![image](https://github.com/chrysly/blaya/assets/113642910/901804b8-9729-4140-97c1-266c18aec523)
 3. Click on the Maya tab, and click `Selected To Queue`. This will transfer all selected objects in the scene in a single .fbx file.
 4. Open a project in Maya.
 5. Right-click the folder icon in the `Custom` tab located near the shelf.
