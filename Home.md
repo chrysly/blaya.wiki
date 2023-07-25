@@ -18,3 +18,15 @@ Steps 3-8 explains how to manually install an add-on in Blender. Feel free to sk
 13. Within the `Custom` tab in the shelves, there should be a new folder icon.
 ![image](https://github.com/chrysly/blaya/assets/113642910/b2712d97-bb6c-4d3d-b615-d1f249208e28)
 14. Right-click this icon to import models from Blender.
+### Using Blaya
+1. Open a scene in Blender.
+2. Once you have made all of your changes, open the 3D-viewport's sidebar. A tab named `Maya` should appear at the bottom.
+![image](https://github.com/chrysly/blaya/assets/113642910/56792a3b-4a68-4184-9afc-d2c861b75fef)
+3. Click on the Maya tab, and click `Selected To Queue`. This will transfer all selected objects in the scene in a single .fbx file.
+4. Open a project in Maya.
+5. Right-click the folder icon in the `Custom` tab located near the shelf.
+![image](https://github.com/chrysly/blaya/assets/113642910/cf6ea57c-311b-46eb-a46b-2c3e147d58aa)
+6. Click `Import from Blender`.
+
+
+
