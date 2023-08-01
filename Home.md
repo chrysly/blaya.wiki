@@ -16,7 +16,9 @@ Steps 3-8 explain how to manually install an add-on in Blender. If you are alrea
 11. Select the script `mayaport.py` and click Open. Make sure you have selected this script and not any other!
 13. At the top left corner of the script editor, select File -> Save Script To Shelf.
 14. In the prompted text field, type "Blaya" or any button name you prefer.
+
 ![image](https://github.com/chrysly/blaya/assets/113642910/84b51f02-f0f9-4eb6-a823-265918557d9e)
+
 15. After clicking "OK", a button should appear in the "Custom" shelf tab.
 ### Using Blaya
 1. Open a scene in Blender.
